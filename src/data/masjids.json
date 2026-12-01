@@ -13,15 +13,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:15"
+        "time": "15:50"
       },
       "maghrib": {
         "type": "offset",
@@ -29,15 +29,18 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "18:45"
       }
     },
     "jumuah": [
       {
+        "khutbah": "12:30"
+      },
+      {
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-03",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape",
     "platform": "plain-html"
@@ -60,11 +63,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
@@ -72,19 +75,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:20"
+        "time": "19:15"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:45"
+        "khutbah": "12:45"
       },
       {
-        "khutbah": "14:45"
+        "khutbah": "13:45"
       }
     ],
-    "lastVerified": "2026-10-03",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "athanplus"
   },
@@ -156,11 +159,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
@@ -168,19 +171,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:40"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:10"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "15:10"
+        "khutbah": "14:05"
       }
     ],
-    "lastVerified": "2026-10-03",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "ad-din",
     "adDinMasjidId": 95
@@ -203,11 +206,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
@@ -215,19 +218,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:15"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:50"
+        "khutbah": "12:50"
       },
       {
-        "khutbah": "15:30"
+        "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-10-03",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "ad-din",
     "adDinMasjidId": 359
@@ -250,11 +253,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:35"
       },
       "maghrib": {
         "type": "offset",
@@ -262,22 +265,22 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:45"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "14:00"
       },
       {
-        "khutbah": "15:00"
+        "khutbah": "14:45"
       }
     ],
-    "lastVerified": "2026-10-03",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "athanplus"
   },
@@ -299,11 +302,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -311,19 +314,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:00"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "15:30"
+        "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-10-03",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
   },
@@ -341,36 +344,36 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "05:45"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "18:30"
-      },
-      "isha": {
-        "type": "fixed",
-        "time": "22:00"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 11
+        "minutes": 10
+      },
+      "isha": {
+        "type": "fixed",
+        "time": "20:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:10"
+        "khutbah": "13:10"
       },
       {
-        "khutbah": "15:10"
+        "khutbah": "14:10"
       }
     ],
-    "lastVerified": "2026-08-24",
-    "needsReview": true,
-    "source": "manual",
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
+    "source": "scrape",
     "platform": "ad-din"
   },
   {
@@ -387,35 +390,35 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 3
+        "minutes": 4
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "20:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:25"
       },
       {
-        "khutbah": "14:45"
+        "khutbah": "14:05"
       }
     ],
-    "lastVerified": "2026-10-03",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "ad-din",
     "adDinMasjidId": 14
@@ -438,11 +441,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:45"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
@@ -450,22 +453,22 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:25"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "14:50"
+        "khutbah": "13:40"
       },
       {
-        "khutbah": "15:35"
+        "khutbah": "14:20"
       }
     ],
-    "lastVerified": "2026-10-03",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "pdf"
   },
@@ -483,35 +486,32 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:35"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 7
+        "minutes": 4
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
-      },
-      {
-        "khutbah": "14:45"
+        "khutbah": "12:30"
       }
     ],
-    "lastVerified": "2026-10-03",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "ad-din"
   },
@@ -529,23 +529,23 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:15"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 0
+        "minutes": 6
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
@@ -553,11 +553,11 @@
         "khutbah": "13:30"
       },
       {
-        "khutbah": "14:45"
+        "khutbah": "14:15"
       }
     ],
-    "lastVerified": "2026-10-03",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
   },
@@ -618,15 +618,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:35"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:45"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -634,19 +634,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "20:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:55"
+        "khutbah": "12:55"
       },
       {
-        "khutbah": "15:30"
+        "khutbah": "14:15"
       }
     ],
-    "lastVerified": "2026-10-03",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
   },
@@ -664,23 +664,23 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:40"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 6
+        "minutes": 5
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:00"
       }
     },
     "jumuah": [
@@ -688,14 +688,14 @@
         "khutbah": "12:10"
       },
       {
-        "khutbah": "13:10"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "14:10"
+        "khutbah": "13:50"
       }
     ],
-    "lastVerified": "2026-10-03",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
   },
@@ -717,31 +717,31 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 2
+        "minutes": 3
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:00"
+        "khutbah": "12:15"
       },
       {
-        "khutbah": "14:00"
+        "khutbah": "13:15"
       }
     ],
-    "lastVerified": "2026-10-03",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
   },
@@ -763,11 +763,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -775,7 +775,7 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "20:00"
       }
     },
     "jumuah": [
@@ -786,7 +786,7 @@
         "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-10-03",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape",
     "platform": "unknown"
@@ -805,15 +805,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
@@ -821,15 +821,15 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:50"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape",
     "timesUrl": "https://istiqamamasjid.com/#pyayer",
@@ -853,11 +853,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
@@ -865,7 +865,7 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:45"
       }
     },
     "jumuah": [
@@ -876,8 +876,8 @@
         "khutbah": "15:15"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "ad-din"
   },
@@ -899,11 +899,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:45"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
@@ -911,22 +911,22 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
+        "khutbah": "13:00"
+      },
+      {
         "khutbah": "13:45"
       },
       {
-        "khutbah": "14:45"
-      },
-      {
-        "khutbah": "15:45"
+        "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
   },
@@ -944,35 +944,35 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:45"
+        "time": "07:00"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:45"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 1
+        "minutes": 5
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "20:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:45"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "15:30"
+        "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "ad-din"
   },
@@ -1033,15 +1033,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
@@ -1049,21 +1049,21 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:15"
       }
     },
     "jumuah": [
       {
+        "khutbah": "12:45"
+      },
+      {
         "khutbah": "13:45"
       },
       {
-        "khutbah": "14:45"
-      },
-      {
-        "khutbah": "16:30"
+        "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape",
     "platform": "unknown"
@@ -1135,11 +1135,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -1147,22 +1147,22 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:45"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:30"
       },
       {
-        "khutbah": "15:15"
+        "khutbah": "14:15"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
   },
@@ -1180,15 +1180,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -1196,19 +1196,16 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:15"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:35"
-      },
-      {
-        "khutbah": "14:00"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "ad-din",
     "adDinMasjidId": 11,
@@ -1228,7 +1225,7 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:35"
       },
       "dhuhr": {
         "type": "fixed",
@@ -1244,7 +1241,7 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:20"
+        "time": "19:30"
       }
     },
     "jumuah": [
@@ -1252,7 +1249,7 @@
         "khutbah": "13:35"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape",
     "platform": "plain-html"
@@ -1370,11 +1367,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:40"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:30"
+        "time": "14:45"
       },
       "maghrib": {
         "type": "offset",
@@ -1382,19 +1379,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:10"
+        "khutbah": "11:55"
       },
       {
-        "khutbah": "13:45"
+        "khutbah": "12:45"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
   },
@@ -1412,15 +1409,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
@@ -1428,19 +1425,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:00"
+        "khutbah": "13:20"
       },
       {
-        "khutbah": "15:20"
+        "khutbah": "14:20"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
   },
@@ -1462,34 +1459,34 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 12
+        "minutes": 13
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
+      {
+        "khutbah": "11:45"
+      },
       {
         "khutbah": "12:45"
       },
       {
         "khutbah": "13:45"
-      },
-      {
-        "khutbah": "15:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
   },
@@ -1511,31 +1508,31 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:40"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
-        "type": "offset",
-        "minutes": 0
+        "type": "fixed",
+        "time": "16:42"
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -1598,31 +1595,31 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:40"
+        "time": "12:40"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "16:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 5
+        "minutes": 3
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "18:45"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -1639,35 +1636,32 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:20"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:25"
+        "time": "14:25"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 3
+        "minutes": 0
       },
       "isha": {
         "type": "fixed",
-        "time": "20:20"
+        "time": "18:15"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
-      },
-      {
-        "khutbah": "14:30"
+        "khutbah": "12:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -1688,19 +1682,19 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:45"
+        "time": "14:45"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 3
+        "minutes": 4
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
@@ -1708,8 +1702,8 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -1726,15 +1720,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:27"
+        "time": "06:33"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:25"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:45"
+        "time": "14:44"
       },
       "maghrib": {
         "type": "offset",
@@ -1742,19 +1736,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:37"
+        "time": "18:26"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -1817,34 +1811,34 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 5
+        "minutes": 4
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:00"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "15:30"
+        "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -1861,15 +1855,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "13:40"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -1877,22 +1871,22 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
+        "khutbah": "12:30"
+      },
+      {
         "khutbah": "13:30"
       },
       {
-        "khutbah": "14:45"
-      },
-      {
-        "khutbah": "15:45"
+        "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -1913,37 +1907,37 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 7
+        "minutes": 8
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "12:00"
+        "khutbah": "11:00"
       },
       {
-        "khutbah": "13:15"
+        "khutbah": "12:15"
+      },
+      {
+        "khutbah": "13:30"
       },
       {
         "khutbah": "14:30"
-      },
-      {
-        "khutbah": "15:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -1968,7 +1962,7 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -1976,7 +1970,7 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "18:30"
       }
     },
     "jumuah": [
@@ -1984,8 +1978,8 @@
         "khutbah": "13:50"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -2002,7 +1996,7 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
@@ -2010,7 +2004,7 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "17:15"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -2018,19 +2012,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:45"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -2047,23 +2041,23 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 7
+        "minutes": 6
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
@@ -2077,8 +2071,8 @@
         "khutbah": "14:15"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -2095,7 +2089,7 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:00"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
@@ -2103,24 +2097,27 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "18:15"
+        "time": "15:45"
       },
       "maghrib": {
-        "type": "offset",
-        "minutes": 1
+        "type": "fixed",
+        "time": "16:46"
       },
       "isha": {
         "type": "fixed",
-        "time": "21:30"
+        "time": "19:15"
       }
     },
     "jumuah": [
       {
         "khutbah": "13:30"
+      },
+      {
+        "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-09-07",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -2141,19 +2138,19 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:15"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 4
+        "minutes": 5
       },
       "isha": {
         "type": "fixed",
-        "time": "20:15"
+        "time": "18:30"
       }
     },
     "jumuah": [
@@ -2161,8 +2158,8 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -2183,11 +2180,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:45"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -2195,11 +2192,11 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -2221,23 +2218,23 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:45"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 6
+        "minutes": 5
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -2259,11 +2256,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:40"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:45"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
@@ -2271,7 +2268,7 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
@@ -2288,8 +2285,8 @@
         "khutbah": "15:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -2306,15 +2303,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:00"
+        "time": "06:15"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
@@ -2322,21 +2319,21 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
+        "khutbah": "12:15"
+      },
+      {
         "khutbah": "13:15"
       },
       {
-        "khutbah": "14:20"
-      },
-      {
-        "khutbah": "15:10"
+        "khutbah": "13:50"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -2354,15 +2351,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:45"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -2370,7 +2367,7 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:15"
       }
     },
     "jumuah": [
@@ -2378,8 +2375,8 @@
         "khutbah": "13:50"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -2448,11 +2445,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
@@ -2460,22 +2457,22 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
+        "khutbah": "12:00"
+      },
+      {
         "khutbah": "13:00"
       },
       {
-        "khutbah": "14:15"
-      },
-      {
-        "khutbah": "15:15"
+        "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -2537,35 +2534,35 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:17"
+        "time": "06:24"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:20"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:30"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 5
+        "minutes": 4
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:45"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:00"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "14:00"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -2582,32 +2579,32 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:45"
+        "time": "07:00"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:45"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 9
+        "minutes": 7
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:00"
+        "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -2628,11 +2625,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:40"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:15"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -2640,18 +2637,18 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:20"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape",
     "timesUrl": "https://www.salaheddin.org/prayer-times.php"
@@ -2670,32 +2667,32 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:45"
+        "time": "16:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 6
+        "minutes": 5
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:00"
+        "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -2716,11 +2713,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
@@ -2728,19 +2725,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:40"
+        "khutbah": "12:40"
       },
       {
-        "khutbah": "14:55"
+        "khutbah": "13:55"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -2795,15 +2792,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:11"
+        "time": "06:23"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:20"
+        "time": "14:27"
       },
       "maghrib": {
         "type": "offset",
@@ -2811,19 +2808,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:08"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:00"
+        "khutbah": "12:00"
       },
       {
-        "khutbah": "13:45"
+        "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -2840,15 +2837,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:20"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -2856,18 +2853,21 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "21:15"
+        "time": "20:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "14:15"
+        "khutbah": "13:00"
+      },
+      {
+        "khutbah": "13:15"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -2885,15 +2885,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:20"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -2901,15 +2901,15 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "21:10"
+        "time": "18:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -2927,35 +2927,35 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:45"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 9
+        "minutes": 10
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "18:45"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:35"
+        "khutbah": "12:35"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -2972,7 +2972,7 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
@@ -2980,7 +2980,7 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -2988,19 +2988,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -3070,7 +3070,7 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "18:00"
+        "time": "16:00"
       },
       "maghrib": {
         "type": "offset",
@@ -3078,7 +3078,7 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "20:00"
       }
     },
     "jumuah": [
@@ -3086,7 +3086,7 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -3108,34 +3108,31 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 6
+        "minutes": 7
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "20:00"
       }
     },
     "jumuah": [
       {
+        "khutbah": "12:30"
+      },
+      {
         "khutbah": "13:30"
-      },
-      {
-        "khutbah": "14:30"
-      },
-      {
-        "khutbah": "15:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -3156,11 +3153,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:30"
+        "time": "14:30"
       },
       "maghrib": {
         "type": "offset",
@@ -3168,19 +3165,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:00"
+        "khutbah": "12:15"
       },
       {
-        "khutbah": "14:00"
+        "khutbah": "13:15"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -3197,15 +3194,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:10"
       },
       "maghrib": {
         "type": "offset",
@@ -3213,7 +3210,7 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:40"
+        "time": "19:00"
       }
     },
     "jumuah": [
@@ -3221,8 +3218,8 @@
         "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -3239,15 +3236,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:01"
+        "time": "06:13"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:30"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
@@ -3255,19 +3252,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:00"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "14:00"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -3284,32 +3281,32 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:45"
+        "time": "06:40"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:40"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 11
+        "minutes": 9
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -3330,31 +3327,31 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:15"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 2
+        "minutes": 7
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -3375,15 +3372,15 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:05"
+        "time": "12:05"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:20"
+        "time": "14:21"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 18
+        "minutes": 20
       },
       "isha": {
         "type": "fixed",
@@ -3391,7 +3388,7 @@
       }
     },
     "jumuah": [],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -3409,15 +3406,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:40"
+        "time": "07:10"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:30"
+        "time": "13:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "16:00"
       },
       "maghrib": {
         "type": "offset",
@@ -3430,11 +3427,11 @@
     },
     "jumuah": [
       {
-        "khutbah": "14:15"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -3455,11 +3452,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:15"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:20"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
@@ -3467,22 +3464,22 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:45"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:55"
+        "khutbah": "12:25"
       },
       {
-        "khutbah": "14:50"
+        "khutbah": "13:15"
       },
       {
-        "khutbah": "15:35"
+        "khutbah": "14:05"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -3499,15 +3496,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
@@ -3515,24 +3512,24 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:05"
+        "khutbah": "12:05"
       },
       {
-        "khutbah": "13:40"
+        "khutbah": "12:40"
       },
       {
-        "khutbah": "14:15"
+        "khutbah": "13:15"
       },
       {
-        "khutbah": "14:50"
+        "khutbah": "13:50"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -3554,30 +3551,30 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:15"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 4
+        "minutes": 10
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:15"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:00"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "15:00"
+        "khutbah": "13:50"
       }
     ],
-    "lastVerified": "2026-10-01",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -3599,11 +3596,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -3611,25 +3608,22 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
+      {
+        "khutbah": "13:00"
+      },
       {
         "khutbah": "14:00"
       },
       {
         "khutbah": "14:45"
-      },
-      {
-        "khutbah": "15:30"
-      },
-      {
-        "khutbah": "16:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -3650,31 +3644,31 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:45"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 4
+        "minutes": 9
       },
       "isha": {
         "type": "fixed",
-        "time": "20:23"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:20"
+        "khutbah": "12:25"
       },
       {
-        "khutbah": "15:10"
+        "khutbah": "13:20"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -3695,11 +3689,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:45"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -3707,22 +3701,22 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:45"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:15"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "15:25"
+        "khutbah": "13:30"
       },
       {
-        "khutbah": "16:25"
+        "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -3739,15 +3733,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:00"
+        "time": "06:15"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:30"
+        "time": "14:30"
       },
       "maghrib": {
         "type": "offset",
@@ -3755,19 +3749,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:08"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:25"
+        "khutbah": "12:55"
       },
       {
-        "khutbah": "14:25"
+        "khutbah": "13:55"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -3784,7 +3778,7 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
@@ -3792,7 +3786,7 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "18:00"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
@@ -3800,19 +3794,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "21:15"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:00"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "15:00"
+        "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -3878,11 +3872,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:45"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
@@ -3890,19 +3884,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:15"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:00"
+        "khutbah": "12:00"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -3919,15 +3913,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:36"
+        "time": "06:41"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
@@ -3935,19 +3929,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:34"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "12:30"
+        "khutbah": "12:15"
       },
       {
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -3964,23 +3958,23 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:35"
+        "time": "06:42"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "15:04"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 9
+        "minutes": 8
       },
       "isha": {
         "type": "fixed",
-        "time": "20:35"
+        "time": "19:30"
       }
     },
     "jumuah": [
@@ -3991,8 +3985,8 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -4013,11 +4007,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
@@ -4025,7 +4019,7 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
@@ -4033,8 +4027,8 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -4051,15 +4045,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:18"
+        "time": "06:23"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:31"
+        "time": "14:35"
       },
       "maghrib": {
         "type": "offset",
@@ -4067,19 +4061,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "18:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:00"
+        "khutbah": "12:00"
       },
       {
-        "khutbah": "14:00"
+        "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -4104,7 +4098,7 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "17:45"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
@@ -4112,16 +4106,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
         "khutbah": "13:45"
+      },
+      {
+        "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -4184,37 +4181,37 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 7
+        "minutes": 5
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:45"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:45"
+        "khutbah": "12:50"
+      },
+      {
+        "khutbah": "13:35"
+      },
+      {
+        "khutbah": "14:05"
       },
       {
         "khutbah": "14:30"
-      },
-      {
-        "khutbah": "15:00"
-      },
-      {
-        "khutbah": "15:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -4231,23 +4228,23 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:15"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:45"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 2
+        "minutes": 1
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
@@ -4255,8 +4252,8 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -4273,23 +4270,23 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:40"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "18:00"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 6
+        "minutes": 5
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:00"
       }
     },
     "jumuah": [
@@ -4297,14 +4294,14 @@
         "khutbah": "12:10"
       },
       {
-        "khutbah": "13:10"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "14:10"
+        "khutbah": "13:50"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -4321,41 +4318,41 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "18:00"
+        "time": "16:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 9
+        "minutes": 0
       },
       "isha": {
         "type": "fixed",
-        "time": "21:00"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
+        "khutbah": "12:45"
+      },
+      {
+        "khutbah": "13:15"
+      },
+      {
         "khutbah": "14:00"
       },
       {
-        "khutbah": "14:50"
-      },
-      {
-        "khutbah": "15:30"
-      },
-      {
-        "khutbah": "16:30"
+        "khutbah": "14:45"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -4372,15 +4369,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:00"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "18:15"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -4388,21 +4385,21 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "21:20"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
+        "khutbah": "12:45"
+      },
+      {
         "khutbah": "13:45"
       },
       {
-        "khutbah": "14:45"
-      },
-      {
-        "khutbah": "15:45"
+        "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-09-03",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -4420,23 +4417,23 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:36"
+        "time": "06:41"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 9
+        "minutes": 8
       },
       "isha": {
         "type": "fixed",
-        "time": "20:34"
+        "time": "19:00"
       }
     },
     "jumuah": [
@@ -4447,8 +4444,8 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -4465,15 +4462,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:00"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "18:15"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -4481,21 +4478,21 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "21:20"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
+        "khutbah": "12:45"
+      },
+      {
         "khutbah": "13:45"
       },
       {
-        "khutbah": "14:45"
-      },
-      {
-        "khutbah": "15:45"
+        "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-09-03",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -4513,15 +4510,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -4529,19 +4526,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:00"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "14:45"
+        "khutbah": "13:45"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -4558,7 +4555,7 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:40"
       },
       "dhuhr": {
         "type": "fixed",
@@ -4566,7 +4563,7 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
@@ -4574,7 +4571,7 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "18:45"
       }
     },
     "jumuah": [
@@ -4582,8 +4579,8 @@
         "khutbah": "13:35"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -4600,7 +4597,7 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "07:00"
+        "time": "07:15"
       },
       "dhuhr": {
         "type": "fixed",
@@ -4608,7 +4605,7 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "18:15"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -4616,15 +4613,15 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "18:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:45"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -4642,27 +4639,27 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:01"
+        "time": "06:16"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:15"
+        "time": "12:14"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:26"
+        "time": "14:21"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 3
+        "minutes": 2
       },
       "isha": {
         "type": "fixed",
-        "time": "20:26"
+        "time": "18:09"
       }
     },
     "jumuah": [],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -4688,7 +4685,7 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -4696,10 +4693,16 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
+      {
+        "khutbah": "12:30"
+      },
+      {
+        "khutbah": "13:00"
+      },
       {
         "khutbah": "13:30"
       },
@@ -4708,15 +4711,9 @@
       },
       {
         "khutbah": "14:30"
-      },
-      {
-        "khutbah": "15:00"
-      },
-      {
-        "khutbah": "15:30"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -4734,15 +4731,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "05:45"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "18:30"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
@@ -4750,15 +4747,15 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "21:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:30"
       }
     ],
-    "lastVerified": "2026-09-07",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape",
     "timesUrl": "http://rahmatcentre.blogspot.com/p/centre-schedule.html"
@@ -4781,11 +4778,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:40"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "18:00"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
@@ -4793,19 +4790,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "21:00"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:45"
+        "khutbah": "12:45"
       },
       {
-        "khutbah": "14:45"
+        "khutbah": "13:45"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -4822,15 +4819,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:00"
+        "time": "06:15"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:30"
+        "time": "14:30"
       },
       "maghrib": {
         "type": "offset",
@@ -4838,19 +4835,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:08"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:25"
+        "khutbah": "12:55"
       },
       {
-        "khutbah": "14:25"
+        "khutbah": "13:55"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -4871,34 +4868,34 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 3
+        "minutes": 2
       },
       "isha": {
         "type": "fixed",
-        "time": "21:00"
+        "time": "19:45"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:25"
       },
       {
-        "khutbah": "15:30"
+        "khutbah": "14:10"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -4919,11 +4916,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:40"
+        "time": "12:40"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:20"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
@@ -4931,16 +4928,16 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:10"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -4965,7 +4962,7 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "17:15"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
@@ -4973,18 +4970,18 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -5002,15 +4999,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:20"
+        "time": "06:35"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:15"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
@@ -5018,18 +5015,18 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "20:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "12:45"
+        "khutbah": "12:00"
       },
       {
-        "khutbah": "13:45"
+        "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -5100,7 +5097,7 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "17:45"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -5108,18 +5105,18 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "18:45"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:00"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "15:15"
+        "khutbah": "13:50"
       }
     ],
-    "lastVerified": "2026-10-01",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -5137,35 +5134,35 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:15"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 6
+        "minutes": 5
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:15"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:40"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "15:00"
+        "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -5182,7 +5179,7 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
@@ -5198,18 +5195,15 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
         "khutbah": "13:30"
-      },
-      {
-        "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-10-06",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -5227,35 +5221,35 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:15"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 0
+        "minutes": 1
       },
       "isha": {
         "type": "fixed",
-        "time": "21:15"
+        "time": "18:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:40"
+        "khutbah": "12:40"
       },
       {
-        "khutbah": "14:40"
+        "khutbah": "13:40"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -5276,11 +5270,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -5288,19 +5282,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:45"
+        "khutbah": "12:45"
       },
       {
-        "khutbah": "14:55"
+        "khutbah": "13:55"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -5321,11 +5315,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:30"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
@@ -5333,18 +5327,18 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:15"
+        "khutbah": "12:15"
       },
       {
-        "khutbah": "14:15"
+        "khutbah": "13:15"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -5362,35 +5356,35 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:40"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
-        "type": "fixed",
-        "time": "18:56"
+        "type": "offset",
+        "minutes": 2
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "18:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "13:20"
       },
       {
-        "khutbah": "14:45"
+        "khutbah": "14:20"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -5455,23 +5449,23 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:50"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "18:00"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 6
+        "minutes": 5
       },
       "isha": {
         "type": "fixed",
-        "time": "21:00"
+        "time": "19:00"
       }
     },
     "jumuah": [
@@ -5479,8 +5473,8 @@
         "khutbah": "13:50"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -5501,28 +5495,28 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 6
+        "minutes": 5
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "18:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -5547,7 +5541,7 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
@@ -5555,7 +5549,7 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
@@ -5563,8 +5557,8 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -5581,35 +5575,35 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:50"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 0
+        "minutes": 1
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:00"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "15:30"
+        "khutbah": "14:15"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -5679,7 +5673,7 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "18:00"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -5687,24 +5681,24 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:45"
+        "khutbah": "12:35"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:15"
       },
       {
-        "khutbah": "15:20"
+        "khutbah": "14:00"
       },
       {
-        "khutbah": "16:15"
+        "khutbah": "14:35"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -5722,35 +5716,35 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:11"
+        "time": "06:24"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:45"
+        "time": "14:45"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 10
+        "minutes": 11
       },
       "isha": {
         "type": "fixed",
-        "time": "20:07"
+        "time": "19:15"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:00"
       },
       {
-        "khutbah": "15:00"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -5767,35 +5761,35 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "05:15"
+        "time": "06:00"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 4
+        "minutes": 3
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "18:45"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:00"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "14:45"
+        "khutbah": "13:45"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -5816,11 +5810,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "18:00"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -5828,22 +5822,22 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:15"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:00"
+        "khutbah": "12:45"
       },
       {
-        "khutbah": "15:00"
+        "khutbah": "13:45"
       },
       {
-        "khutbah": "16:15"
+        "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -5860,15 +5854,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:40"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -5876,18 +5870,18 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:35"
+        "khutbah": "12:35"
       },
       {
-        "khutbah": "14:35"
+        "khutbah": "13:35"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -5909,34 +5903,34 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 9
+        "minutes": 27
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:15"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:15"
       },
       {
-        "khutbah": "15:30"
+        "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -5953,35 +5947,35 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 4
+        "minutes": 5
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -6002,31 +5996,31 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:15"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 7
+        "minutes": 12
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:15"
+        "khutbah": "12:40"
       },
       {
-        "khutbah": "14:15"
+        "khutbah": "13:40"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -6047,34 +6041,34 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 12
+        "minutes": 13
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
+      {
+        "khutbah": "11:45"
+      },
       {
         "khutbah": "12:45"
       },
       {
         "khutbah": "13:45"
-      },
-      {
-        "khutbah": "15:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -6167,15 +6161,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:45"
+        "time": "07:00"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
@@ -6183,21 +6177,18 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
+        "khutbah": "13:15"
+      },
+      {
         "khutbah": "14:15"
-      },
-      {
-        "khutbah": "15:15"
-      },
-      {
-        "khutbah": "16:00"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -6215,35 +6206,35 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:30"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 7
+        "minutes": 6
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "14:45"
+        "khutbah": "13:45"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -6298,15 +6289,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -6314,18 +6305,18 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "18:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:10"
+        "khutbah": "12:10"
       },
       {
-        "khutbah": "14:10"
+        "khutbah": "13:15"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -6389,7 +6380,7 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "17:45"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
@@ -6397,18 +6388,18 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:35"
+        "khutbah": "12:35"
       },
       {
-        "khutbah": "15:35"
+        "khutbah": "15:05"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape",
     "timesUrl": "https://timing.athanplus.com/masjid/widgets/monthly?theme=1&masjid_id=XAlyX6db"
@@ -6465,29 +6456,36 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "05:45"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "18:45"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 0
+        "minutes": 3
       },
       "isha": {
         "type": "fixed",
-        "time": "21:30"
+        "time": "19:30"
       }
     },
-    "jumuah": [],
-    "lastVerified": "2026-08-31",
-    "needsReview": true,
-    "source": "manual"
+    "jumuah": [
+      {
+        "khutbah": "13:00"
+      },
+      {
+        "khutbah": "14:00"
+      }
+    ],
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
+    "source": "scrape"
   },
   {
     "id": "masjid-subhan-ajax",
@@ -6503,29 +6501,36 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:00"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "18:15"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 0
+        "minutes": 4
       },
       "isha": {
         "type": "fixed",
-        "time": "21:30"
+        "time": "19:30"
       }
     },
-    "jumuah": [],
-    "lastVerified": "2026-08-31",
-    "needsReview": true,
-    "source": "manual"
+    "jumuah": [
+      {
+        "khutbah": "13:00"
+      },
+      {
+        "khutbah": "14:00"
+      }
+    ],
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
+    "source": "scrape"
   },
   {
     "id": "isna-canada",
@@ -6541,7 +6546,7 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
@@ -6549,24 +6554,24 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 7
+        "minutes": 8
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:00"
+        "khutbah": "12:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -6587,28 +6592,28 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 9
+        "minutes": 10
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:45"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -6663,7 +6668,7 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
@@ -6671,24 +6676,24 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "15:10"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 4
+        "minutes": 6
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:45"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -6713,27 +6718,24 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "17:15"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 5
+        "minutes": 4
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:15"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
-      },
-      {
-        "khutbah": "15:00"
+        "khutbah": "12:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -6750,15 +6752,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:11"
+        "time": "06:23"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:30"
+        "time": "14:45"
       },
       "maghrib": {
         "type": "offset",
@@ -6766,19 +6768,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:00"
+        "khutbah": "12:00"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -6795,15 +6797,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:50"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:45"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
@@ -6811,16 +6813,16 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:55"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:30"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -6837,23 +6839,23 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:40"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:20"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 13
+        "minutes": 7
       },
       "isha": {
         "type": "fixed",
-        "time": "20:50"
+        "time": "19:40"
       }
     },
     "jumuah": [
@@ -6861,8 +6863,8 @@
         "khutbah": "13:35"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -6883,11 +6885,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -6895,22 +6897,22 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "14:15"
+        "khutbah": "13:15"
       },
       {
-        "khutbah": "15:00"
+        "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -6927,15 +6929,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:45"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -6943,18 +6945,18 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:00"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "14:45"
+        "khutbah": "13:45"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -6976,31 +6978,31 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:45"
+        "time": "15:45"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 5
+        "minutes": 10
       },
       "isha": {
         "type": "fixed",
-        "time": "20:23"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:20"
+        "khutbah": "12:25"
       },
       {
-        "khutbah": "15:10"
+        "khutbah": "13:20"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7021,19 +7023,19 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:40"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:30"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 7
+        "minutes": 6
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
@@ -7041,8 +7043,8 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7059,38 +7061,38 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:11"
+        "time": "06:24"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "14:45"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 2
+        "minutes": 0
       },
       "isha": {
         "type": "fixed",
-        "time": "20:25"
+        "time": "19:40"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:00"
+        "khutbah": "11:30"
       },
       {
-        "khutbah": "14:15"
+        "khutbah": "12:40"
       },
       {
-        "khutbah": "15:45"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7111,11 +7113,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:45"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -7123,19 +7125,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:15"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:55"
       }
     ],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7156,11 +7158,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "18:00"
+        "time": "16:00"
       },
       "maghrib": {
         "type": "offset",
@@ -7168,18 +7170,18 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:50"
+        "khutbah": "12:55"
       },
       {
-        "khutbah": "14:50"
+        "khutbah": "13:55"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -7190,7 +7192,6 @@
     "lat": 43.676721,
     "lng": -79.819683,
     "website": "https://www.mpicbrampton.com/",
-    "timesUrl": "https://www.prayertimedisplay.com/ptdp/ldt.php?masjid=MAS001",
     "calc": {
       "method": "NorthAmerica",
       "madhab": "shafi"
@@ -7202,34 +7203,34 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 7
+        "minutes": 5
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:15"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:15"
+        "khutbah": "12:10"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:10"
       },
       {
-        "khutbah": "15:30"
+        "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7247,41 +7248,41 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:19"
+        "time": "06:26"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:40"
+        "time": "14:43"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 6
+        "minutes": 5
       },
       "isha": {
         "type": "fixed",
-        "time": "20:21"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:15"
+        "khutbah": "12:09"
       },
       {
-        "khutbah": "14:15"
+        "khutbah": "13:00"
       },
       {
-        "khutbah": "15:00"
+        "khutbah": "13:30"
       },
       {
-        "khutbah": "15:45"
+        "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7299,11 +7300,11 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:03"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:10"
       },
       "asr": {
         "type": "fixed",
@@ -7311,22 +7312,19 @@
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 9
+        "minutes": 22
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "18:11"
       }
     },
     "jumuah": [
       {
         "khutbah": "12:30"
-      },
-      {
-        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -7348,28 +7346,31 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "13:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:15"
+        "time": "15:15"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 8
+        "minutes": 7
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:05"
+        "khutbah": "12:45"
+      },
+      {
+        "khutbah": "13:55"
       }
     ],
-    "lastVerified": "2026-10-02",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7386,15 +7387,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:00"
+        "time": "06:15"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:40"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:15"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
@@ -7402,15 +7403,15 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:45"
+        "time": "18:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-10-02",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -7472,15 +7473,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:40"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:05"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -7488,19 +7489,16 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:10"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:00"
-      },
-      {
-        "khutbah": "14:30"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7517,15 +7515,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:30"
+        "time": "06:14"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:30"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -7533,7 +7531,7 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:15"
+        "time": "19:15"
       }
     },
     "jumuah": [
@@ -7541,8 +7539,8 @@
         "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7559,15 +7557,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:10"
+        "time": "06:20"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:45"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
@@ -7575,19 +7573,19 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:04"
+        "time": "20:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:00"
+        "khutbah": "12:00"
       },
       {
-        "khutbah": "14:15"
+        "khutbah": "13:15"
       }
     ],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7605,35 +7603,32 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:00"
+        "time": "06:15"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:30"
+        "time": "14:30"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 4
+        "minutes": 3
       },
       "isha": {
         "type": "fixed",
-        "time": "20:15"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:15"
-      },
-      {
-        "khutbah": "14:15"
+        "khutbah": "12:15"
       }
     ],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7651,23 +7646,23 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:15"
+        "time": "12:15"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:30"
+        "time": "14:30"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 5
+        "minutes": 4
       },
       "isha": {
         "type": "fixed",
-        "time": "20:15"
+        "time": "19:30"
       }
     },
     "jumuah": [
@@ -7675,8 +7670,8 @@
         "khutbah": "13:15"
       }
     ],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7694,35 +7689,35 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:21"
+        "time": "06:29"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:52"
+        "time": "14:44"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 4
+        "minutes": 5
       },
       "isha": {
         "type": "fixed",
-        "time": "20:15"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:30"
+        "khutbah": "12:30"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7732,7 +7727,6 @@
     "lat": 46.096399,
     "lng": -77.487762,
     "website": "https://www.ovicentre.org/",
-    "timesUrl": "https://mawaqit.net/en/ottawa-valley-islamic-center-deep-river-k0j1p0-canada",
     "calc": {
       "method": "NorthAmerica",
       "madhab": "shafi"
@@ -7751,8 +7745,8 @@
         "time": "17:30"
       },
       "maghrib": {
-        "type": "offset",
-        "minutes": 3
+        "type": "fixed",
+        "time": "16:23"
       },
       "isha": {
         "type": "fixed",
@@ -7764,7 +7758,7 @@
         "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-10-06",
+    "lastVerified": "2026-11-30",
     "needsReview": true,
     "source": "scrape"
   },
@@ -7775,7 +7769,6 @@
     "lat": 45.193711,
     "lng": -75.842143,
     "website": "https://ricottawa.ca/",
-    "timesUrl": "https://mawaqit.net/en/richmond-islamic-community-ottawa-ottawa-k0a-2z0-canada",
     "calc": {
       "method": "NorthAmerica",
       "madhab": "shafi"
@@ -7783,35 +7776,35 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:15"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 8
+        "minutes": 4
       },
       "isha": {
         "type": "fixed",
-        "time": "20:15"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:15"
+        "khutbah": "12:15"
       },
       {
-        "khutbah": "14:30"
+        "khutbah": "13:15"
       }
     ],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7828,15 +7821,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:51"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:45"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
@@ -7844,12 +7837,16 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "19:59"
+        "time": "19:00"
       }
     },
-    "jumuah": [],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "jumuah": [
+      {
+        "khutbah": "12:00"
+      }
+    ],
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7867,15 +7864,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:15"
+        "time": "14:30"
       },
       "maghrib": {
         "type": "offset",
@@ -7883,16 +7880,16 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "19:59"
+        "time": "19:30"
       }
     },
     "jumuah": [
       {
-        "khutbah": "13:00"
+        "khutbah": "12:30"
       }
     ],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7909,23 +7906,23 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:22"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "12:30"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:00"
+        "time": "14:03"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 5
+        "minutes": 4
       },
       "isha": {
         "type": "fixed",
-        "time": "20:00"
+        "time": "18:25"
       }
     },
     "jumuah": [
@@ -7933,8 +7930,8 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7944,7 +7941,6 @@
     "lat": 42.306793,
     "lng": -82.97497,
     "website": "https://www.piousmosque.com/",
-    "timesUrl": "https://mawaqit.net/en/pious-windsor",
     "calc": {
       "method": "NorthAmerica",
       "madhab": "shafi"
@@ -7952,32 +7948,32 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:33"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "14:00"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:43"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 6
+        "minutes": 9
       },
       "isha": {
         "type": "fixed",
-        "time": "20:36"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:00"
+        "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -7987,7 +7983,6 @@
     "lat": 43.442275,
     "lng": -79.694884,
     "website": "http://www.darfoundation.com/",
-    "timesUrl": "https://mawaqit.net/en/dar-fondation",
     "calc": {
       "method": "NorthAmerica",
       "madhab": "shafi"
@@ -7995,15 +7990,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:45"
+        "time": "12:45"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "15:00"
       },
       "maghrib": {
         "type": "offset",
@@ -8011,22 +8006,16 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:30"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "12:15"
-      },
-      {
-        "khutbah": "13:30"
-      },
-      {
-        "khutbah": "14:45"
+        "khutbah": "11:00"
       }
     ],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -8048,11 +8037,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:30"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:00"
+        "time": "14:45"
       },
       "maghrib": {
         "type": "offset",
@@ -8060,16 +8049,16 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:15"
+        "time": "19:00"
       }
     },
     "jumuah": [
       {
-        "khutbah": "14:00"
+        "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -8079,7 +8068,6 @@
     "lat": 43.187207,
     "lng": -80.072253,
     "website": "https://www.aiccanada.org/",
-    "timesUrl": "https://mawaqit.net/en/alkhairia-islamic-centre-of-ancaster-hamilton-l0r-1r0-canada",
     "calc": {
       "method": "NorthAmerica",
       "madhab": "hanafi"
@@ -8087,15 +8075,15 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:35"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:38"
+        "time": "13:00"
       },
       "asr": {
         "type": "fixed",
-        "time": "17:15"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -8103,7 +8091,7 @@
       },
       "isha": {
         "type": "fixed",
-        "time": "20:16"
+        "time": "18:45"
       }
     },
     "jumuah": [
@@ -8111,8 +8099,8 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   },
   {
@@ -8122,7 +8110,6 @@
     "lat": 45.610326,
     "lng": -74.605405,
     "website": "http://hicc-ccih.org/",
-    "timesUrl": "https://mawaqit.net/en/hawkesbury-islamic-community-centre-hawkesbury-k6a-1b2-canada",
     "calc": {
       "method": "NorthAmerica",
       "madhab": "shafi"
@@ -8130,23 +8117,23 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:07"
+        "time": "06:15"
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "13:06"
+        "time": "12:08"
       },
       "asr": {
         "type": "fixed",
-        "time": "16:15"
+        "time": "14:18"
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 10
+        "minutes": 9
       },
       "isha": {
         "type": "fixed",
-        "time": "20:00"
+        "time": "18:30"
       }
     },
     "jumuah": [
@@ -8154,8 +8141,8 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-10-06",
-    "needsReview": true,
+    "lastVerified": "2026-11-30",
+    "needsReview": false,
     "source": "scrape"
   }
 ]
