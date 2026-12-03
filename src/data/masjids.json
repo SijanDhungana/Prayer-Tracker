@@ -40,7 +40,7 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": true,
     "source": "scrape",
     "platform": "plain-html"
@@ -86,7 +86,7 @@
         "khutbah": "13:45"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape",
     "platform": "athanplus"
@@ -167,7 +167,7 @@
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 8
+        "minutes": 7
       },
       "isha": {
         "type": "fixed",
@@ -182,7 +182,7 @@
         "khutbah": "14:05"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape",
     "platform": "ad-din",
@@ -229,8 +229,8 @@
         "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-12-01",
-    "needsReview": true,
+    "lastVerified": "2026-12-03",
+    "needsReview": false,
     "source": "scrape",
     "platform": "ad-din",
     "adDinMasjidId": 359
@@ -261,7 +261,7 @@
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 2
+        "minutes": 3
       },
       "isha": {
         "type": "fixed",
@@ -279,7 +279,7 @@
         "khutbah": "14:45"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape",
     "platform": "athanplus"
@@ -356,7 +356,7 @@
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 12
+        "minutes": 10
       },
       "isha": {
         "type": "fixed",
@@ -371,7 +371,7 @@
         "khutbah": "14:10"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape",
     "platform": "ad-din"
@@ -418,7 +418,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape",
     "platform": "ad-din",
     "adDinMasjidId": 14
@@ -467,7 +467,7 @@
         "khutbah": "14:20"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape",
     "platform": "pdf"
@@ -510,7 +510,7 @@
         "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape",
     "platform": "ad-din"
@@ -556,7 +556,7 @@
         "khutbah": "14:15"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
@@ -645,7 +645,7 @@
         "khutbah": "14:15"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
@@ -676,7 +676,7 @@
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 4
+        "minutes": 5
       },
       "isha": {
         "type": "fixed",
@@ -694,7 +694,7 @@
         "khutbah": "13:50"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
@@ -740,7 +740,7 @@
         "khutbah": "13:15"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
@@ -759,7 +759,7 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:30"
       },
       "dhuhr": {
         "type": "fixed",
@@ -767,7 +767,7 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "15:45"
+        "time": "15:30"
       },
       "maghrib": {
         "type": "offset",
@@ -786,8 +786,8 @@
         "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "lastVerified": "2026-12-03",
+    "needsReview": true,
     "source": "scrape",
     "platform": "unknown"
   },
@@ -829,7 +829,7 @@
         "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": true,
     "source": "scrape",
     "timesUrl": "https://istiqamamasjid.com/#pyayer",
@@ -876,7 +876,7 @@
         "khutbah": "15:15"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape",
     "platform": "ad-din"
@@ -925,7 +925,7 @@
         "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
@@ -965,13 +965,13 @@
     },
     "jumuah": [
       {
-        "khutbah": "12:45"
+        "khutbah": "13:00"
       },
       {
         "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape",
     "platform": "ad-din"
@@ -1063,7 +1063,7 @@
         "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": true,
     "source": "scrape",
     "platform": "unknown"
@@ -1161,7 +1161,7 @@
         "khutbah": "14:15"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
@@ -1192,7 +1192,7 @@
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 5
+        "minutes": 6
       },
       "isha": {
         "type": "fixed",
@@ -1204,7 +1204,7 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape",
     "platform": "ad-din",
@@ -1233,7 +1233,7 @@
       },
       "asr": {
         "type": "fixed",
-        "time": "17:10"
+        "time": "14:55"
       },
       "maghrib": {
         "type": "offset",
@@ -1249,7 +1249,7 @@
         "khutbah": "13:35"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": true,
     "source": "scrape",
     "platform": "plain-html"
@@ -1391,7 +1391,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape",
     "platform": "unknown"
   },
@@ -1436,7 +1436,7 @@
         "khutbah": "14:20"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
@@ -1485,7 +1485,7 @@
         "khutbah": "13:45"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape",
     "platform": "unknown"
@@ -1516,7 +1516,7 @@
       },
       "maghrib": {
         "type": "fixed",
-        "time": "16:42"
+        "time": "16:41"
       },
       "isha": {
         "type": "fixed",
@@ -1531,7 +1531,7 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -1618,7 +1618,7 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -1661,7 +1661,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -1690,7 +1690,7 @@
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 3
+        "minutes": 4
       },
       "isha": {
         "type": "fixed",
@@ -1702,7 +1702,7 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -1720,7 +1720,7 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:34"
+        "time": "06:35"
       },
       "dhuhr": {
         "type": "fixed",
@@ -1747,7 +1747,7 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -1819,7 +1819,7 @@
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 5
+        "minutes": 4
       },
       "isha": {
         "type": "fixed",
@@ -1837,7 +1837,7 @@
         "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -1885,7 +1885,7 @@
         "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -1936,7 +1936,7 @@
         "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -1978,7 +1978,7 @@
         "khutbah": "13:50"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -2023,7 +2023,7 @@
         "khutbah": "13:45"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -2071,7 +2071,7 @@
         "khutbah": "14:15"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -2116,7 +2116,7 @@
         "khutbah": "14:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -2158,7 +2158,7 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -2196,7 +2196,7 @@
       }
     },
     "jumuah": [],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": true,
     "source": "scrape"
   },
@@ -2226,7 +2226,7 @@
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 6
+        "minutes": 5
       },
       "isha": {
         "type": "fixed",
@@ -2234,7 +2234,7 @@
       }
     },
     "jumuah": [],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": true,
     "source": "scrape"
   },
@@ -2285,7 +2285,7 @@
         "khutbah": "15:00"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -2333,7 +2333,7 @@
         "khutbah": "13:50"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": true,
     "source": "scrape"
   },
@@ -2375,7 +2375,7 @@
         "khutbah": "13:50"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -2471,7 +2471,7 @@
         "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -2534,7 +2534,7 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:25"
+        "time": "06:27"
       },
       "dhuhr": {
         "type": "fixed",
@@ -2546,7 +2546,7 @@
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 5
+        "minutes": 4
       },
       "isha": {
         "type": "fixed",
@@ -2561,7 +2561,7 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -2591,7 +2591,7 @@
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 8
+        "minutes": 7
       },
       "isha": {
         "type": "fixed",
@@ -2603,7 +2603,7 @@
         "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -2648,7 +2648,7 @@
         "khutbah": "13:20"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": true,
     "source": "scrape",
     "timesUrl": "https://www.salaheddin.org/prayer-times.php"
@@ -2691,7 +2691,7 @@
         "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -2736,7 +2736,7 @@
         "khutbah": "13:55"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -2758,11 +2758,11 @@
       },
       "dhuhr": {
         "type": "fixed",
-        "time": "11:55"
+        "time": "11:56"
       },
       "asr": {
         "type": "fixed",
-        "time": "14:11"
+        "time": "14:10"
       },
       "maghrib": {
         "type": "offset",
@@ -2774,7 +2774,7 @@
       }
     },
     "jumuah": [],
-    "lastVerified": "2026-12-01",
+    "lastVerified": "2026-12-03",
     "needsReview": true,
     "source": "scrape"
   },
@@ -2792,7 +2792,7 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:25"
+        "time": "06:26"
       },
       "dhuhr": {
         "type": "fixed",
@@ -2819,7 +2819,7 @@
         "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -2867,7 +2867,7 @@
         "khutbah": "13:15"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": true,
     "source": "scrape"
   },
@@ -2909,7 +2909,7 @@
         "khutbah": "13:00"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": true,
     "source": "scrape"
   },
@@ -2954,7 +2954,7 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -2999,7 +2999,7 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -3086,7 +3086,7 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": true,
     "source": "scrape"
   },
@@ -3116,7 +3116,7 @@
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 6
+        "minutes": 7
       },
       "isha": {
         "type": "fixed",
@@ -3131,7 +3131,7 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -3161,7 +3161,7 @@
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 7
+        "minutes": 8
       },
       "isha": {
         "type": "fixed",
@@ -3176,7 +3176,7 @@
         "khutbah": "13:15"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -3206,7 +3206,7 @@
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 6
+        "minutes": 7
       },
       "isha": {
         "type": "fixed",
@@ -3218,7 +3218,7 @@
         "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -3236,7 +3236,7 @@
     "iqamah": {
       "fajr": {
         "type": "fixed",
-        "time": "06:15"
+        "time": "06:16"
       },
       "dhuhr": {
         "type": "fixed",
@@ -3263,7 +3263,7 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -3305,7 +3305,7 @@
         "khutbah": "14:00"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -3335,7 +3335,7 @@
       },
       "maghrib": {
         "type": "offset",
-        "minutes": 7
+        "minutes": 8
       },
       "isha": {
         "type": "fixed",
@@ -3350,7 +3350,7 @@
         "khutbah": "13:30"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -3388,7 +3388,7 @@
       }
     },
     "jumuah": [],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": true,
     "source": "scrape"
   },
@@ -3430,7 +3430,7 @@
         "khutbah": "13:45"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -3478,7 +3478,7 @@
         "khutbah": "14:05"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": false,
     "source": "scrape"
   },
@@ -3529,7 +3529,7 @@
         "khutbah": "13:50"
       }
     ],
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-03",
     "needsReview": true,
     "source": "scrape"
   },
@@ -3668,7 +3668,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -3716,7 +3716,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -3761,7 +3761,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -3806,7 +3806,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -3896,7 +3896,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -3941,7 +3941,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -3986,7 +3986,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -4028,7 +4028,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -4073,7 +4073,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -4115,7 +4115,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -4208,7 +4208,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -4250,7 +4250,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -4298,7 +4298,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -4349,7 +4349,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -4442,7 +4442,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -4535,7 +4535,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -4577,7 +4577,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -4799,7 +4799,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -4844,7 +4844,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -4892,7 +4892,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -4934,7 +4934,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -5159,7 +5159,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -5246,7 +5246,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -5291,7 +5291,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -5381,7 +5381,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -5471,7 +5471,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -5513,7 +5513,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -5555,7 +5555,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -5600,7 +5600,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -5741,7 +5741,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -5927,7 +5927,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -5972,7 +5972,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -6017,7 +6017,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -6065,7 +6065,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -6231,7 +6231,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -6481,7 +6481,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -6526,7 +6526,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -6568,7 +6568,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -6610,7 +6610,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -6690,7 +6690,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -6732,7 +6732,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -6777,7 +6777,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -6819,7 +6819,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -6861,7 +6861,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -6909,7 +6909,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -6999,7 +6999,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -7041,7 +7041,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -7089,7 +7089,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -7134,7 +7134,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -7227,7 +7227,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -7279,7 +7279,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -7367,7 +7367,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -7495,7 +7495,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -7537,7 +7537,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -7579,7 +7579,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -7625,7 +7625,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -7668,7 +7668,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -7714,7 +7714,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -7801,7 +7801,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -7843,7 +7843,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -7886,7 +7886,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -7928,7 +7928,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -7970,7 +7970,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -8012,7 +8012,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -8055,7 +8055,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -8097,7 +8097,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   },
   {
@@ -8139,7 +8139,7 @@
       }
     ],
     "lastVerified": "2026-12-02",
-    "needsReview": false,
+    "needsReview": true,
     "source": "scrape"
   }
 ]
